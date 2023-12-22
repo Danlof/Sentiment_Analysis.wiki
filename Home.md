@@ -9,9 +9,13 @@ kaggle is good place to start , on the contrarily  i might decide to scrape a fe
 ### Data analysis
 
 Here check for missing headlines in the given file
+
 Drop rows that have missing headlines
-Drop repetitive rows 
+
+Drop repetitive rows
+ 
 Analyze sentence structure to know the average length of the sentences
+
 Create a wordcloud
 
 ### Preprocessing 
@@ -21,11 +25,13 @@ tokenize the words
 ### Modeling 
 
 use the pretained glove model 
+
 adjust the learning rates for a good model 
 
  ### Model Evaluation
 
 create graphs that shows how the model generalizes to new data 
+
 repeat the process with new parameters incase of overfitting or underfitting 
 
 ### Predict 
